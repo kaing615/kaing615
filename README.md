@@ -5,9 +5,9 @@
 
 # Tam Nguyen Dinh (Kai Nguyen)
 
-**Software Engineer Intern · Backend, Cloud & Automation**
+**Software Engineer - Backend, Cloud & Automation**
 
-I'm Kai, a software engineering intern based in Vietnam and a student at the University of Information Technology, VNU-HCM. My focus is on backend systems and the engineering around them, from designing an API and its data model to testing, deploying, and monitoring the service.
+I'm Kai, a software engineering based in Vietnam and a student at the University of Information Technology, VNU-HCM. My focus is on backend systems and the engineering around them, from designing an API and its data model to testing, deploying, and monitoring the service.
 
 [Email](mailto:kainguyen615@gmail.com) · [LinkedIn](https://linkedin.com/in/tamnguyendinh615) · [Résumé](https://drive.google.com/file/d/17Cj2dKm41jipFlTdzOVABLKp6asRCjgx/view?usp=sharing)
 
